@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="180" viewBox="0 0 1040 180" role="img" aria-label="W212 telemetry">
+<rect width="1040" height="180" rx="18" fill="#101c30"/>
+<g font-family="Verdana, sans-serif">
+<text x="48" y="61" fill="#ff977d" font-size="18" letter-spacing="3">PYTHON · CSV</text>
+<text x="46" y="126" fill="#f7faff" font-size="50" font-weight="bold">W212 telemetry</text>
+</g>
+<path d="M45 95a100 100 0 0 1 200 0 M145 95l64-62 M145 12V25 M72 60l12 6 M218 60l-12 6 M101 25l8 12" transform="translate(682 40)" stroke="#ff977d" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</svg>
