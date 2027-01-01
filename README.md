@@ -6,6 +6,27 @@
 
 [Исходный код](w212_speedometer.py) · [Скачать ZIP](https://github.com/nikita8334750/w212-speedometer/archive/refs/heads/main.zip) · [Каталог проектов](https://github.com/nikita8334750/project-lab)
 
+[![CI](https://github.com/nikita8334750/w212-speedometer/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/nikita8334750/w212-speedometer/actions/workflows/ci.yml) · [MIT](LICENSE) · [Релизы](https://github.com/nikita8334750/w212-speedometer/releases)
+
+## Как это работает
+
+```mermaid
+flowchart LR
+    A["CSV"] --> B["обороты колеса"] --> C["сглаживание"] --> D["панель"]
+```
+
+Для просмотра тестовой поездки выполните `python w212_speedometer.py --mode csv --csv-path data/sample_w212_telemetry.csv`.
+
+Последний кадр из примера поездки
+
+```text
+   0.0 км                0:00 ч
+   0.0 л/100км           8.4 км/ч
+-----------------------------------------------
+ 6.0 °C              PRND: D
+Текущий расход: 52.4 л/100км
+```
+
 ## Два источника данных
 
 | Режим | Когда использовать |
